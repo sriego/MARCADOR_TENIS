@@ -1,0 +1,34 @@
+package upm.app.console.commands;
+
+import upm.app.console.CommandLineInterface;
+import upm.app.console.Commands;
+import upm.app.data.models.Rol;
+
+import java.util.List;
+
+public class Exit implements Commands {
+    @Override
+    public String valor() {
+        return CommandLineInterface.EXIT;
+    }
+
+    @Override
+    public String mensajeAyuda() {
+        return "Terminar la ejecucion. ";
+    }
+
+    @Override
+    public List<Rol> rolesValidos() {
+        return Rol.all();
+    }
+
+    @Override
+    public List<String> params() {
+        return List.of();
+    }
+
+    @Override
+    public void execute(String[] atributos) {
+        //
+    }
+}
